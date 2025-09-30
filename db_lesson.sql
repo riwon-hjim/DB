@@ -41,6 +41,7 @@ values
 (2, 'なななななななななな'),
 (3, 'にににににににににに');
 
+
 -- Q4
 update people set department_id=5 where name='不思議沢みちこ';
 
